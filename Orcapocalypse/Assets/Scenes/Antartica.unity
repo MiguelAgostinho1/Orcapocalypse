@@ -9910,6 +9910,10 @@ PrefabInstance:
       propertyPath: orcaRb
       value: 
       objectReference: {fileID: 649718878}
+    - target: {fileID: 1346172268835908139, guid: 18378a67e4ec27047b9a160cd4a81041, type: 3}
+      propertyPath: harpoonPrefab
+      value: 
+      objectReference: {fileID: 3160464877181850134, guid: 47e0873feb56090408a93babb6b319c4, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
